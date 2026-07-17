@@ -346,7 +346,11 @@ export default function BookingForm({
   const getWhatsAppLink = (booking: Booking) => {
     const defaultNumber = "558881933665"; // Official Whatsapp: +55 88 8193-3665
     const formattedDate = formatPortugueseDate(booking.date);
-    const message = `Olá, meu nome é ${booking.clientName}. Acabei de realizar um agendamento na Jesuino's para o dia ${formattedDate} às ${booking.time} e gostaria de confirmar.`;
+    const message = `Olá, meu nome é ${booking.clientName}.
+    Acabei de realizar um agendamento na Jesuino's e gostaria de confirmar. 
+    📅 Data: ${formattedDate}
+    🕒 Hora: ${booking.time}
+    ✂️ Serviço: ${selectedService.name}`;
     return `https://wa.me/${defaultNumber}?text=${encodeURIComponent(message)}`;
   };
 
