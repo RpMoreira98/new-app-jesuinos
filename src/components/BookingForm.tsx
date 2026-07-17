@@ -348,9 +348,9 @@ export default function BookingForm({
     const formattedDate = formatPortugueseDate(booking.date);
     const message = `Olá, meu nome é ${booking.clientName}.
     Acabei de realizar um agendamento na Jesuino's e gostaria de confirmar. 
-    📅 Data: ${formattedDate}
-    🕒 Hora: ${booking.time}
-    ✂️ Serviço: ${selectedService.name}`;
+    Data: ${formattedDate}
+    Hora: ${booking.time}
+    Serviço: ${selectedService.name}`;
     return `https://wa.me/${defaultNumber}?text=${encodeURIComponent(message)}`;
   };
 
