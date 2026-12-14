@@ -81,31 +81,31 @@ export default function BookingForm({
   const services = [
     {
       name: "Corte de Cabelo",
-      price: "R$ 25,00",
+      price: "R$ 30,00",
       duration: "40 min",
       desc: "Corte moderno e finalização",
     },
     {
       name: "Corte de Cabelo + Barba",
-      price: "R$ 40,00",
+      price: "R$ 45,00",
       duration: "75 min",
       desc: "Corte de cabelo com finalização + barba com design personalizado",
     },
     {
       name: "Combo Cabelo + Barba + Sobrancelha",
-      price: "R$ 50,00",
+      price: "R$ 55,00",
       duration: "75 min",
       desc: "Corte de cabelo + barbaterapia + sobrancelha na navalha",
     },
     {
       name: "Barba",
-      price: "R$ 20,00",
+      price: "R$ 25,00",
       duration: "30 min",
       desc: "Barba com design personalizado e finalização",
     },
     {
       name: "Sobrancelha na Navalha",
-      price: "R$ 7,00",
+      price: "R$ 10,00",
       duration: "15 min",
       desc: "Desenho feito com lâmina de alta precisão",
     },
